@@ -1,6 +1,6 @@
 # Waypoint website
 
-Static site for Waypoint, a project of Sovereign Edge Inc.: https://frenchtoastbig7-ux.github.io/waypoint-site/
+Static site for Waypoint, a project of Sovereign Edge Inc.: https://waypoint.sovereignedgeinc.com/
 
 Plain HTML and CSS, no JavaScript, cookies or trackers. Served by GitHub Pages from `main`.
 When an app releases a new version, update the "Current version" line on its page.
