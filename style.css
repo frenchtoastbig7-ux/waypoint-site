@@ -63,6 +63,7 @@ h2{font:700 clamp(2rem,4.5vw,3.25rem)/1.02 var(--display);letter-spacing:-.035em
 .gg{--wash:radial-gradient(120% 90% at 85% 0%,#FFA63D 0%,transparent 55%),linear-gradient(140deg,#FF4F9A 0%,#8B45F5 55%,#1B1035 100%);--accent:#FF7FB5}
 .sp{--wash:linear-gradient(140deg,#0E5596 0%,#0B3F78 40%,#061D3A 100%);--accent:#6FB2FF}
 .wk{--wash:linear-gradient(140deg,#C7181F 0%,#A30F18 40%,#4A0408 100%);--accent:#FF6B70}
+.sh{--wash:radial-gradient(120% 90% at 85% 0%,#E8293A 0%,transparent 55%),linear-gradient(140deg,#5A1220 0%,#2A0D14 45%,#0E2A2D 100%);--accent:#FF5A5F}
 .wp{--wash:radial-gradient(120% 90% at 80% 0%,#D2AE62 0%,transparent 60%),linear-gradient(140deg,#5A4C34 0%,#2A241B 50%,#161411 100%);--accent:#E3C27E}
 
 /* Principles */
