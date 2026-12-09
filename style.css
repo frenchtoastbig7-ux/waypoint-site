@@ -144,5 +144,8 @@ footer a{color:var(--mute)}
 .payopt .prose{margin:0 0 1rem}
 .payopt .small{font-size:.85rem;margin:1rem 0 0}
 .btcrow{display:flex;gap:1.25rem;align-items:flex-start;flex-wrap:wrap;width:100%}
-.btcrow>div{flex:1;min-width:12rem}
+.btcrow{gap:.6rem;align-items:center}.btcrow form{margin:0}
+button.btn{cursor:pointer;font:600 .95rem var(--sans);border:0}button.btn.ghost{border:1px solid rgba(255,255,255,.35)}
+.btcother{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;width:100%;margin-top:.6rem}.btcother label{width:100%}
+.btcother input{height:3rem;width:8rem;padding:0 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.18);color:var(--text);font:500 1rem var(--mono)}
 .qr{background:#fff;border-radius:12px;padding:8px;flex:none}
